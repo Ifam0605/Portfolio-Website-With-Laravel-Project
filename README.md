@@ -27,4 +27,30 @@ The website includes the following sections:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/yourusername/portfolio-website.git
+   https://github.com/Ifam0605/Portfolio-Website-With-Laravel-Project.git
+   
+2. Navigate into the project:
+
+    ```bash
+    cd portfolio-website
+
+3. Install dependencies:
+
+     ```bash
+     composer install
+     npm install
+     npm run dev
+
+4. Copy the .env.example file to .env and configure your database:
+     ```bash
+     cp .env.example .env
+     php artisan key:generate
+
+5. Run migrations:
+
+   ```bash
+   php artisan migrate
+
+6. Start the development server:
+
+    php artisan serve
