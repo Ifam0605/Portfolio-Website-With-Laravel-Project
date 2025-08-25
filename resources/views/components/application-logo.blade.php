@@ -1,0 +1,1 @@
+<img src="{{asset('logo/a2i.png')}}" width ="100px">
