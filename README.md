@@ -52,5 +52,5 @@ The website includes the following sections:
    php artisan migrate
 
 6. Start the development server:
-
+    ```bash
     php artisan serve
